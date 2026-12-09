@@ -9,10 +9,12 @@
   "tts_engine": "edge",
   "cover_text": "9 MILLION YEN MAKEUP BILL",
   "built_at": "2026-12-08T21:32:03.888744+00:00",
-  "status": "pending",
+  "status": "published",
   "tier": "caution",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261208-reel/reel.mp4",
   "last_error": "Graph API 17841464984780637/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"AJu5zuQSCvv6Zz_q16j5e_J\"}}",
   "last_attempt_at": "2026-12-08T21:42:16.510506+00:00",
-  "attempts": 1
+  "attempts": 1,
+  "media_id": "18503734432111055",
+  "published_at": "2026-12-09T04:25:47.351061+00:00"
 }
