@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "caution",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261215-708-undocumented-immigrants-nabbed-on-jeju-d/reel.mp4",
-  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 16-Dec-26 09:26:52 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AFjTBCIZJTfGswgJ_iYdtct\"}}",
-  "last_attempt_at": "2026-12-16T17:26:52.095541+00:00",
-  "attempts": 5
+  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 16-Dec-26 15:29:00 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AUxrLb8dA1vMOhnPbmT21hg\"}}",
+  "last_attempt_at": "2026-12-16T23:29:00.174090+00:00",
+  "attempts": 6
 }
