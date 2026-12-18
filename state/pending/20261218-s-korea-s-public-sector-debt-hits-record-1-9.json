@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261218-s-korea-s-public-sector-debt-hits-record-1-9/reel.mp4",
-  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Friday, 18-Dec-26 12:39:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AYueUrWe0JzrhQZMi5ogsi3\"}}",
-  "last_attempt_at": "2026-12-18T20:39:42.626424+00:00",
-  "attempts": 3
+  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Friday, 18-Dec-26 14:33:12 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AMAmDWj5DRP9XfoJCKA31ng\"}}",
+  "last_attempt_at": "2026-12-18T22:33:07.454000+00:00",
+  "attempts": 4
 }
