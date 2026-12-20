@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261217-sk-innovation-to-sell-50-pct-stake-in-sk-inc/reel.mp4",
-  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Saturday, 19-Dec-26 20:59:24 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AAp-VKdqvU04Eh051DZ_om5\"}}",
-  "last_attempt_at": "2026-12-20T04:59:20.626441+00:00",
-  "attempts": 21
+  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Saturday, 19-Dec-26 23:30:06 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AudRoVp4qfhaqJLXvDlxN4x\"}}",
+  "last_attempt_at": "2026-12-20T07:30:01.122740+00:00",
+  "attempts": 22
 }
