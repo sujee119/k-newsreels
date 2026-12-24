@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261224-wang-son-taek-hidden-paradoxes-of-us-troop-p/reel.mp4",
-  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 24-Dec-26 13:30:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A30tIDnUfQ__qOhoSttIUQA\"}}",
-  "last_attempt_at": "2026-12-24T21:30:11.344356+00:00",
+  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 24-Dec-26 13:31:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"Ay5xRnJ4w_lYcCRV1apOcLc\"}}",
+  "last_attempt_at": "2026-12-24T21:30:57.121924+00:00",
   "attempts": 3
 }
