@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261223-s-korea-u-s-reach-consensus-on-announcing-ta/reel.mp4",
-  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 23-Dec-26 15:30:13 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"Aa16AKaP1ru85UWheBjaaMy\"}}",
-  "last_attempt_at": "2026-12-23T23:29:54.804053+00:00",
-  "attempts": 4
+  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 23-Dec-26 18:32:41 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A27W1chxC7kTdqHrXg7BSnY\"}}",
+  "last_attempt_at": "2026-12-24T02:32:24.271969+00:00",
+  "attempts": 5
 }
