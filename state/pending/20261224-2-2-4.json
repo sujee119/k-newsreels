@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "caution",
   "video_url": "https://github.com/sujee119/k-newsreels/releases/download/reel-20261224-2-2-4/reel.mp4",
-  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Tuesday, 29-Dec-26 16:30:41 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A4aJ5Bu5qNrH8K1ry-4_WYu\"}}",
-  "last_attempt_at": "2026-12-30T00:30:29.769851+00:00",
+  "last_error": "Graph API 17841464984780637/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Tuesday, 29-Dec-26 16:31:11 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AZEhlIfvG-JT1d3660bNTdN\"}}",
+  "last_attempt_at": "2026-12-30T00:30:48.295658+00:00",
   "attempts": 32
 }
